@@ -1,0 +1,28 @@
+# Môi trường ảo Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# File byte-compiled của Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File cấu hình môi trường (chứa mật khẩu DB, MQTT)
+.env
+.env.local
+.env.*.local
+
+# Thư mục log và SQLite (nếu có)
+*.log
+*.sqlite3
+
+# Thư mục IDE/Editor
+.vscode/
+.idea/
+
+# Thư mục của hệ điều hành
+.DS_Store
+Thumbs.db
